@@ -1,0 +1,10 @@
+# Optional: Netlify / Cloudflare Pages headers. No Content-Security-Policy is set on purpose:
+# product photos are hosted on a third-party CDN and the contact page embeds a map.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate

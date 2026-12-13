@@ -1,0 +1,30 @@
+# robots.txt - H & H Enterprises
+# Search engines and AI search / user-retrieval crawlers may fetch all public pages.
+# AI model-TRAINING crawlers (GPTBot, ClaudeBot, Google-Extended, CCBot, Applebot-Extended) are intentionally
+# NOT listed: the original site had no training-crawler preference, so none is changed or enabled here.
+# Owner decision: to opt out of training, add "User-agent: GPTBot" + "Disallow: /" (repeat per training bot).
+
+User-agent: *
+Allow: /
+
+# Search / answer-engine indexing crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# User-initiated retrieval (fetches a page when a person asks about it)
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+Sitemap: https://handhenterprises.co.in/sitemap.xml

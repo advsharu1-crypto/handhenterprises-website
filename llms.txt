@@ -1,0 +1,35 @@
+# H & H Enterprises
+
+> H & H Enterprises is a Chennai-based supplier of label printers, barcode printers, cable ID and ferrule printers, printing consumables and office equipment, working with brands including Brother, DYMO, TSC, Godex, Canon and Casio. Products are sold on an enquiry and quotation basis; prices are not published on the website.
+
+Address: 88, Perambur Barracks Road, Vepery, Chennai 600007, Tamil Nadu, India
+Phone: 08047647480
+Website: https://handhenterprises.co.in/
+
+This file is an optional, informal overview for AI tools. It is not an established standard and does not affect search ranking.
+
+## Main pages
+- [All products](https://handhenterprises.co.in/products/): 44 products in 16 categories
+- [Brands](https://handhenterprises.co.in/brands/): brand listing
+- [Industries and applications](https://handhenterprises.co.in/industries/)
+- [Request a quote](https://handhenterprises.co.in/quote/)
+- [Contact](https://handhenterprises.co.in/contact/)
+- [About](https://handhenterprises.co.in/about/)
+
+## Product categories
+- [Brother Laminated Label Printers](https://handhenterprises.co.in/products/brother-laminated-label-printers/): Laminated labelling for any environment.
+- [Thermal Label Printers](https://handhenterprises.co.in/products/thermal-label-printers/): Direct thermal labelling for busy workflows.
+- [DYMO Label Printers](https://handhenterprises.co.in/products/dymo-label-printers/): DYMO labelling for office and warehouse.
+- [Casio Label Printers](https://handhenterprises.co.in/products/casio-label-printers/): Compact Casio label printing.
+- [Handheld Printers](https://handhenterprises.co.in/products/handheld-printers/): Portable printing where the work happens.
+- [Barcode Printers](https://handhenterprises.co.in/products/barcode-printers/): Barcode printing for retail and logistics.
+- [Cable ID Printers](https://handhenterprises.co.in/products/cable-id-printers/): Cable and wire identification equipment.
+- [Ferrule Printing Machines](https://handhenterprises.co.in/products/ferrule-printing-machines/): Ferrule marking for wiring and panels.
+- [Lettering Machines](https://handhenterprises.co.in/products/lettering-machines/): Lettering and ferrule marking machines.
+- [Sticker Rolls](https://handhenterprises.co.in/products/sticker-rolls/): Sticker and label rolls.
+- [Label Tapes](https://handhenterprises.co.in/products/label-tapes/): Label cassettes and tapes.
+- [Thermal Transfer Ribbons](https://handhenterprises.co.in/products/thermal-transfer-ribbons/): Ribbons for thermal transfer printing.
+- [Cartridges](https://handhenterprises.co.in/products/cartridges/): Tape cartridges for label printers.
+- [Paper Shredding Machines](https://handhenterprises.co.in/products/paper-shredding-machines/): Secure paper disposal for the office.
+- [Counting Machines](https://handhenterprises.co.in/products/counting-machines/): Cash and note counting equipment.
+- [Diaries & Stationery](https://handhenterprises.co.in/products/diaries-stationery/): Corporate diaries and stationery.
