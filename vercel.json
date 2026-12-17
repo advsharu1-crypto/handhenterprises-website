@@ -1,185 +1,195 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": false,
-  "trailingSlash": true,
-  "redirects": [
+ "trailingSlash": true,
+ "cleanUrls": false,
+ "redirects": [
+  {
+   "source": "/profile.html",
+   "destination": "/about/",
+   "permanent": true
+  },
+  {
+   "source": "/stationary-product.html",
+   "destination": "/products/",
+   "permanent": true
+  },
+  {
+   "source": "/enquiry.html",
+   "destination": "/contact/",
+   "permanent": true
+  },
+  {
+   "source": "/sitemap.html",
+   "destination": "/sitemap/",
+   "permanent": true
+  },
+  {
+   "source": "/photos.html",
+   "destination": "/gallery/",
+   "permanent": true
+  },
+  {
+   "source": "/testimonial.html",
+   "destination": "/reviews/",
+   "permanent": true
+  },
+  {
+   "source": "/quality.html",
+   "destination": "/quality/",
+   "permanent": true
+  },
+  {
+   "source": "/laminated-label-printers.html",
+   "destination": "/products/brother-laminated-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/thermal-label-printer.html",
+   "destination": "/products/thermal-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/epson-label-printer.html",
+   "destination": "/products/dymo-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/dymo-label-printers.html",
+   "destination": "/products/dymo-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/sticker-roll.html",
+   "destination": "/products/sticker-rolls/",
+   "permanent": true
+  },
+  {
+   "source": "/bar-code-printers.html",
+   "destination": "/products/barcode-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/barcode-label-printer.html",
+   "destination": "/products/barcode-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/cable-id-printer.html",
+   "destination": "/products/cable-id-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/shredding-machines.html",
+   "destination": "/products/paper-shredding-machines/",
+   "permanent": true
+  },
+  {
+   "source": "/paper-shedder.html",
+   "destination": "/products/paper-shredding-machines/",
+   "permanent": true
+  },
+  {
+   "source": "/cartridges.html",
+   "destination": "/products/cartridges/",
+   "permanent": true
+  },
+  {
+   "source": "/multifunction-printer.html",
+   "destination": "/products/counting-machines/",
+   "permanent": true
+  },
+  {
+   "source": "/currency-counting-machine.html",
+   "destination": "/products/counting-machines/",
+   "permanent": true
+  },
+  {
+   "source": "/handheld-printer.html",
+   "destination": "/products/handheld-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/lettering-machines-and-ferrule-printing-machine.html",
+   "destination": "/products/lettering-machines/",
+   "permanent": true
+  },
+  {
+   "source": "/ferrule-printing-machine.html",
+   "destination": "/products/ferrule-printing-machines/",
+   "permanent": true
+  },
+  {
+   "source": "/brother-label-printers.html",
+   "destination": "/products/thermal-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/thermal-printer.html",
+   "destination": "/products/thermal-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/computer-printers.html",
+   "destination": "/products/brother-laminated-label-printers/",
+   "permanent": true
+  },
+  {
+   "source": "/grey-marble.html",
+   "destination": "/products/diaries-stationery/",
+   "permanent": true
+  },
+  {
+   "source": "/metal-door.html",
+   "destination": "/products/diaries-stationery/",
+   "permanent": true
+  },
+  {
+   "source": "/granite-slab.html",
+   "destination": "/products/diaries-stationery/",
+   "permanent": true
+  },
+  {
+   "source": "/laboratory-chemicals.html",
+   "destination": "/products/diaries-stationery/",
+   "permanent": true
+  },
+  {
+   "source": "/(.*)",
+   "has": [
     {
-      "source": "/profile.html",
-      "destination": "/about/",
-      "permanent": true
-    },
-    {
-      "source": "/stationary-product.html",
-      "destination": "/products/",
-      "permanent": true
-    },
-    {
-      "source": "/enquiry.html",
-      "destination": "/contact/",
-      "permanent": true
-    },
-    {
-      "source": "/sitemap.html",
-      "destination": "/sitemap/",
-      "permanent": true
-    },
-    {
-      "source": "/photos.html",
-      "destination": "/gallery/",
-      "permanent": true
-    },
-    {
-      "source": "/testimonial.html",
-      "destination": "/reviews/",
-      "permanent": true
-    },
-    {
-      "source": "/quality.html",
-      "destination": "/quality/",
-      "permanent": true
-    },
-    {
-      "source": "/laminated-label-printers.html",
-      "destination": "/products/brother-laminated-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/thermal-label-printer.html",
-      "destination": "/products/thermal-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/epson-label-printer.html",
-      "destination": "/products/dymo-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/dymo-label-printers.html",
-      "destination": "/products/dymo-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/sticker-roll.html",
-      "destination": "/products/sticker-rolls/",
-      "permanent": true
-    },
-    {
-      "source": "/bar-code-printers.html",
-      "destination": "/products/barcode-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/barcode-label-printer.html",
-      "destination": "/products/barcode-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/cable-id-printer.html",
-      "destination": "/products/cable-id-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/shredding-machines.html",
-      "destination": "/products/paper-shredding-machines/",
-      "permanent": true
-    },
-    {
-      "source": "/paper-shedder.html",
-      "destination": "/products/paper-shredding-machines/",
-      "permanent": true
-    },
-    {
-      "source": "/cartridges.html",
-      "destination": "/products/cartridges/",
-      "permanent": true
-    },
-    {
-      "source": "/multifunction-printer.html",
-      "destination": "/products/counting-machines/",
-      "permanent": true
-    },
-    {
-      "source": "/currency-counting-machine.html",
-      "destination": "/products/counting-machines/",
-      "permanent": true
-    },
-    {
-      "source": "/handheld-printer.html",
-      "destination": "/products/handheld-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/lettering-machines-and-ferrule-printing-machine.html",
-      "destination": "/products/lettering-machines/",
-      "permanent": true
-    },
-    {
-      "source": "/ferrule-printing-machine.html",
-      "destination": "/products/ferrule-printing-machines/",
-      "permanent": true
-    },
-    {
-      "source": "/brother-label-printers.html",
-      "destination": "/products/thermal-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/thermal-printer.html",
-      "destination": "/products/thermal-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/computer-printers.html",
-      "destination": "/products/brother-laminated-label-printers/",
-      "permanent": true
-    },
-    {
-      "source": "/grey-marble.html",
-      "destination": "/products/diaries-stationery/",
-      "permanent": true
-    },
-    {
-      "source": "/metal-door.html",
-      "destination": "/products/diaries-stationery/",
-      "permanent": true
-    },
-    {
-      "source": "/granite-slab.html",
-      "destination": "/products/diaries-stationery/",
-      "permanent": true
-    },
-    {
-      "source": "/laboratory-chemicals.html",
-      "destination": "/products/diaries-stationery/",
-      "permanent": true
+     "type": "host",
+     "value": "www.handhenterprises.co.in"
     }
-  ],
-  "headers": [
+   ],
+   "destination": "https://handhenterprises.co.in/$1",
+   "permanent": true
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
     {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "camera=(), microphone=(), geolocation=()"
-        }
-      ]
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
     },
     {
-      "source": "/assets/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    },
+    {
+     "key": "Permissions-Policy",
+     "value": "camera=(), microphone=(), geolocation=()"
     }
-  ]
+   ]
+  },
+  {
+   "source": "/assets/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  }
+ ]
 }

@@ -3,13 +3,17 @@
 > H & H Enterprises is a Chennai-based supplier of label printers, barcode printers, cable ID and ferrule printers, printing consumables and office equipment, working with brands including Brother, DYMO, TSC, Godex, Canon and Casio. Products are sold on an enquiry and quotation basis; prices are not published on the website.
 
 Address: 88, Perambur Barracks Road, Vepery, Chennai 600007, Tamil Nadu, India
-Phone: 08047647480
+Phone: 044 2661 3525, 94442 12555, 97102 73552
+Email: hhenterprises.chennai@gmail.com
+Google Business Profile: https://share.google/5cW54rI0BA1FYVSQA
+IndiaMART: https://www.indiamart.com/hh-enterprises/profile.html
+JustDial: https://www.justdial.com/Chennai/H-H-Enterprises-Near-Sangeetha-Mobiles-Vepery/044PJDYPCG5634_BZDET
 Website: https://handhenterprises.co.in/
 
 This file is an optional, informal overview for AI tools. It is not an established standard and does not affect search ranking.
 
 ## Main pages
-- [All products](https://handhenterprises.co.in/products/): 44 products in 16 categories
+- [All products](https://handhenterprises.co.in/products/): 56 products in 18 categories
 - [Brands](https://handhenterprises.co.in/brands/): brand listing
 - [Industries and applications](https://handhenterprises.co.in/industries/)
 - [Request a quote](https://handhenterprises.co.in/quote/)
@@ -23,6 +27,7 @@ This file is an optional, informal overview for AI tools. It is not an establish
 - [Casio Label Printers](https://handhenterprises.co.in/products/casio-label-printers/): Compact Casio label printing.
 - [Handheld Printers](https://handhenterprises.co.in/products/handheld-printers/): Portable printing where the work happens.
 - [Barcode Printers](https://handhenterprises.co.in/products/barcode-printers/): Barcode printing for retail and logistics.
+- [ID Card Printers](https://handhenterprises.co.in/products/id-card-printers/): Print staff, student and access cards in-house.
 - [Cable ID Printers](https://handhenterprises.co.in/products/cable-id-printers/): Cable and wire identification equipment.
 - [Ferrule Printing Machines](https://handhenterprises.co.in/products/ferrule-printing-machines/): Ferrule marking for wiring and panels.
 - [Lettering Machines](https://handhenterprises.co.in/products/lettering-machines/): Lettering and ferrule marking machines.
@@ -31,5 +36,6 @@ This file is an optional, informal overview for AI tools. It is not an establish
 - [Thermal Transfer Ribbons](https://handhenterprises.co.in/products/thermal-transfer-ribbons/): Ribbons for thermal transfer printing.
 - [Cartridges](https://handhenterprises.co.in/products/cartridges/): Tape cartridges for label printers.
 - [Paper Shredding Machines](https://handhenterprises.co.in/products/paper-shredding-machines/): Secure paper disposal for the office.
+- [Laminating Machines](https://handhenterprises.co.in/products/laminating-machines/): Pouch lamination from ID size to A3.
 - [Counting Machines](https://handhenterprises.co.in/products/counting-machines/): Cash and note counting equipment.
 - [Diaries & Stationery](https://handhenterprises.co.in/products/diaries-stationery/): Corporate diaries and stationery.

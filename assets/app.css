@@ -313,6 +313,38 @@
 body[style*="overflow: hidden"] .hh-fab{display:none}
 @media(prefers-reduced-motion:reduce){.hh-fab-btn{transition:none}.hh-fab-btn:hover{transform:none}}
 
+/* ---- brand cards with logos (home strip, /brands) + footer profile chips ---- */
+.hb2-grid{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:768px){.hb2-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1100px){.hb2-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.hb2-card{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:148px;padding:22px 22px 18px;background:#fff;border:1px solid #E1EAF6;border-radius:16px;box-shadow:0 8px 24px -14px rgba(16,38,64,.28);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;position:relative;overflow:hidden;color:#102640;text-decoration:none}
+.hb2-card::after{content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#EAF3FF,#D6E8FA 70%);opacity:.7;pointer-events:none}
+.hb2-card:hover,.hb2-card:focus-visible{transform:translateY(-3px);box-shadow:0 16px 32px -16px rgba(0,86,214,.4);border-color:#B9D2F3}
+.hb2-lg{display:flex;align-items:center;height:62px;position:relative;z-index:1}
+.hb2-logo{width:auto;height:auto;max-width:100%;max-height:52px;object-fit:contain;display:block}
+.hb2-word{font-size:1.5rem;font-weight:700;color:#102640}
+.hb2-ct{position:relative;z-index:1;font-size:.72rem;letter-spacing:.14em;font-weight:600;color:#4B5B70;border-left:3px solid #FFB000;padding-left:10px;text-transform:uppercase}
+.hb2-ct b{font-weight:800;color:#102640;margin-right:.4em}
+.hb2-all{display:inline-flex;width:auto;align-items:center;gap:.4rem;padding:.7rem 1.2rem;border:1.5px solid #0056D6;border-radius:999px;color:#0056D6;font-weight:600;font-size:.95rem;text-decoration:none;white-space:nowrap;background:#fff}
+.hb2-all:hover{background:#0056D6;color:#fff}
+.hb2-sec{background:#F6F9FD;padding:56px 0 48px}
+.hb2-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.hb2-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.hb2-eye{display:flex;align-items:center;gap:12px;font-size:.75rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#0056D6;margin:0 0 10px}
+.hb2-eye i{display:block;width:40px;height:2px;background:#FFB000}
+.hb2-h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.08;color:#102640}
+.hb2-note{margin:28px 0 0;font-size:.8rem;color:#5B6B80;max-width:760px}
+@media(max-width:640px){.hb2-sec{padding:40px 0 36px}.hb2-card{min-height:132px;padding:18px 16px 14px}}
+.hb2-aside{display:flex;align-items:center;justify-content:center;min-height:170px;padding:32px;background:#fff;border:1px solid #E1EAF6;border-radius:18px;box-shadow:0 12px 30px -18px rgba(16,38,64,.35)}
+.hb2-logo-lg{max-height:84px;max-width:100%}
+dl.divide-y>div{grid-template-columns:2rem 8rem minmax(0,1fr)}
+dl.divide-y dd{min-width:0;overflow-wrap:anywhere}
+@media(max-width:420px){dl.divide-y>div{grid-template-columns:1.75rem 6.2rem minmax(0,1fr)}}
+.hb2-ph{display:flex;flex-wrap:wrap;gap:4px 14px}
+.hb2-stack{display:flex;flex-direction:column;gap:4px}
+.hb2-ol{display:inline-flex;align-items:center;padding:.4rem .85rem;border:1px solid rgba(255,255,255,.3);border-radius:999px;color:#fff;font-size:.78rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.hb2-ol:hover{background:#FFB000;border-color:#FFB000;color:#102640}
+
 /* ===== hh-add: pages and facts added from the previous website (scoped, hhx-*) ===== */
 .hhx-grid{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:640px){.hhx-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
